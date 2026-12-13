@@ -35,7 +35,7 @@
 
   <header>
     <h1><span class="brand">Duebell Fleet</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-11-17 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-13 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -71,11 +71,15 @@
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。本アプリが開発者に情報を送ることはありません。</p>
   <p>［ヘルプ］＞［Duebell シリーズのアプリ］から姉妹アプリを選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（<code>cid=fleetapp</code>）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。［ヘルプ］＞［G-Works のサイト（シリーズのアプリの一覧）］を選んだときは、開発者の製品サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。どちらも利用者が選んだときだけ開き、本アプリからそのページへ情報を送ることはありません。</p>
 
+  <h3>3b. AI 連携（MCP）</h3>
+  <p>本アプリには、AI アシスタント（Claude Desktop など）から台帳を読むための補助プログラム（duebell-fleet-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身は台帳の内容をインターネットへ送信しません（G-Works を含む外部に何も送りません）。</p>
+  <p>このプログラムは、本アプリのデータベース（利用者が引数で指定したもの、または本アプリの設定で開くもの）を<strong>読み取り専用で</strong>開き、AI アシスタントの問い合わせに応じて、車両・期限と契約情報・要対応・整備・燃料と通行料・事故・運転日誌・日常点検・アルコールチェック・費用の内容を、同じパソコンの中でその AI アシスタントに返します（台帳を書き換えることはなく、編集のロックも取りません）。利用者が AI アシスタントを通じて頼んだときだけ、印刷用 HTML を書き出しのフォルダ（既定は<code>ドキュメント\DuebellFleet</code> の下）に書き出します（同じ名前のファイルは上書きしません）。そのため、AI アシスタントへ返す結果には、車両名・ナンバー・車台番号、担当者・運転者・確認者の名前、契約先の担当者名と電話番号、アルコールチェックの結果、事故の状況と相手の情報、費用が含まれることがあります。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。AI アシスタントに何を渡すかは、利用者（会社）の判断によります。</p>
+
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
 
   <h3>5. 書き出し機能について</h3>
-  <p>CSV・印刷用 HTML・カレンダー（.ics）への書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
+  <p>CSV・印刷用 HTML・カレンダー（.ics）への書き出しは、利用者が明示的に操作したとき（AI 連携では、利用者が AI アシスタントを通じて頼んだとき）にのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ、AI 連携では書き出しのフォルダ）です。本アプリが外部へ送信することはありません。</p>
 
   <h3>6. データの保存期間と削除</h3>
   <p>データは、利用者が削除するまで保存されます。本アプリをアンインストールしても、業務データを失わないようデータベース・バックアップ・添付書類（「ドキュメント」の <code>DuebellFleet</code> フォルダ）は残ります。設定ファイルはアンインストール時に削除されます。完全に消去するには、「ドキュメント」の <code>DuebellFleet</code> フォルダ（および利用者が指定した保存場所）を削除してください。</p>
@@ -128,11 +132,15 @@
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies to that. The App itself never sends information to the developer.</p>
   <p>When you choose one of our other apps under [Help] &gt; [Duebell series apps], the App opens its Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (<code>cid=fleetapp</code>), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [Help] &gt; [G-Works website], the App opens the developer's product website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Both open only when you choose them, and the App sends no information to these pages.</p>
 
+  <h3>3b. AI connection (MCP)</h3>
+  <p>The App includes a helper program (duebell-fleet-mcp.exe) that lets AI assistants such as Claude Desktop read the ledger. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself never sends the contents of the ledger over the internet, to G-Works or to anyone else.</p>
+  <p>The helper opens the App's database (the one given in its arguments, or the one the App opens by its settings) <strong>read-only</strong> and, when the AI assistant asks, returns vehicles, due dates and contracts, items needing attention, maintenance, fuel and tolls, accidents, drive logs, daily inspections, alcohol checks and costs to that assistant on the same PC (it never changes the ledger and never takes the edit lock). Only when you ask through the AI assistant, it writes printable HTML into the export folder (by default under <code>Documents\DuebellFleet</code>; an existing file is never overwritten). The results returned to the AI assistant may therefore include vehicle names, plates and VINs, the names of persons in charge, drivers and checkers, contacts and phone numbers of contracts, results of alcohol checks, the circumstances of accidents and the other party, and costs. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. What to give an AI assistant is your (your company's) decision.</p>
+
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
 
   <h3>5. Export features</h3>
-  <p>Export to CSV, printable HTML and calendar files (.ics) runs only when you ask for it, and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
+  <p>Export to CSV, printable HTML and calendar files (.ics) runs only when you ask for it (through the AI assistant, for the AI connection), and writes to the location you choose (printable HTML goes to the temporary folder, or to the export folder for the AI connection). The App never transmits anything.</p>
 
   <h3>6. Retention and deletion</h3>
   <p>Data is kept until you delete it. Uninstalling the App leaves the database, backups and attached documents (the <code>DuebellFleet</code> folder in Documents) in place so that business data is not lost; the settings file is removed with the App. To remove everything, delete the <code>DuebellFleet</code> folder in Documents (and any other location you chose for the database).</p>
